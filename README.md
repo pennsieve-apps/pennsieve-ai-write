@@ -187,3 +187,16 @@ as a blocking result, and emits paired review snapshots, LaTeX, and a compact
 readiness record. It requires the Anthropic 1.x-compatible Governor transport
 from `pennsieve-llm` 0.6.1. The rerun will confirm the current Bedrock
 assignments.
+
+## Explore it with an AI assistant
+
+Tools such as Claude Code, Codex, or Cursor can read this repository for you. Open the tool in
+the cloned folder and ask in plain words. For example:
+
+> Read `README.md` and `src/write/pipeline.py`. Then explain how a manuscript is drafted, audited
+> and revised.
+
+> Open `src/write/prompts/paper_auditor.md` and explain what each of the four labels means for a
+> claim.
+
+> List what the Paper Writer is given as input, and what it is not allowed to cite.
